@@ -10,3 +10,4 @@ Os seguintes itens devem estar instalados para executar o servidor:
   - php7.0-mbstring
   - php7.0-pgsql
 * composer
+* apache2
